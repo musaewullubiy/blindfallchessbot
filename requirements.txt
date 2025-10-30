@@ -1,0 +1,9 @@
+aiogram==3.7.0
+SQLAlchemy==2.0.31
+psycopg[binary]==3.1.19
+python-dotenv==1.0.1
+python-chess==1.999
+cairosvg==2.7.1
+cairocffi==1.6.1
+Pillow==10.4.0
+imageio==2.35.1
